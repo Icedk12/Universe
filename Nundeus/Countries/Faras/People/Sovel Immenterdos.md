@@ -14,13 +14,13 @@ Nationality:: "[[Ilveri]]"
 # Sovel Immenterdos:
 
 ## Description:
-One of the 7 Great Kings of the Grand World Council. He was often described as slick, sleazy and quite rude.
+One of the 7 Great Kings of the Grand World Council. He was often described as slick, sleazy and quite rude. Despite his flaws, he was also credited as a loyal and hard-working man.
 ## Family:
 Father: [[Ikaru Immenterdos]], Carpenter.
 
 Mother: [[Firelda Immenterdos]], Royal Maid.
 
-Guardian: [[Ilgas Ifnoria]], King of Kings.
+Adopted Father: [[Ilgas Ifnoria]], King of Kings.
 
 Older Brother: [[Shaul Immenterdos]], 1st King of Amberkley.
 
