@@ -20,9 +20,8 @@ Capital: "[[Capital City]]"
 A brief summary of the planet, visual appearance from orbit, and general reputation.
 
 ## Geography & Climate
-* **Terrain:** Describe major continents, oceans, biomes, or notable geological anomalies.
 * **Water Coverage:** From 0-100%
-* **Climate:** Note seasonal extremes, storms, radiation, or tectonic activity.
+* **Climate:** Average temperature, humidity
 
 ## Ecology & Resources
 * **Fauna:** 
@@ -35,13 +34,6 @@ A brief summary of the planet, visual appearance from orbit, and general reputat
 * **Imports:**
   - [[Cloth]]
   - [[Spice]]
-
-## Politics
-* **Demographics:** Who lives here, and how are settlements distributed?
-* **Government:** Detail the ruling body, laws, and allegiances.
-* **Major Locations:**
-  * [[Capital City]] — Brief description
-  * [[Notable Landmark or Spaceport]] — Brief description
 
 ## History
 * **Founding:** How the world was settled or discovered.

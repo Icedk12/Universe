@@ -13,7 +13,6 @@ Star System: "[[Star System Name]]"
 Planets: "[[Planet 1]], [[Planet 2]]"
 Habitable Zone: 0.95–1.37 AU
 ---
-
 # Overview
 A brief summary of the star, visual appearance, and colour.
 
@@ -23,7 +22,6 @@ A brief summary of the star, visual appearance, and colour.
   - [[Planet]]
   - [[Asteroid Belt or Station]]
 
-
 ## History & Lore
-- **Discovery / Significance:** Cultural, religious, or strategic importance to local civilizations.
+- **Significance:** Cultural, religious, or strategic importance to local civilizations.
 - **Recent Events:** Current conflicts, stellar instability, or plot hooks.
