@@ -8,17 +8,29 @@ Population:: ""
 # (Insert Country Name)
 
 ## Description:
-An wealthy autocratic state that controls a large area of the Example Continent. 
-- 1 City.
-- 10 Towns.
-- 20 Villages.
+An wealthy autocratic state that controls a large area of the Example Continent.
 
 ## Capital City:
 
+| Name | Population | Wealth Factor |
+| :--- | :---: | ---: |
+| Capitolia | 100,000 | 100 |
 
 ## Rulers:
 
-### Timeline:
-(1/1/0): X became king.
+## Timeline:
+(1/01/00): Country founded.
 
-(1/1/0): Y killed X and became king.
+(2/01/00): X became king.
+
+## Map
+
+
+## Locations
+
+| Name | Population | Wealth Factor |
+| :--- | :---: | ---: |
+| Capitolia | 100,000 | 100 |
+| Hamletia | 100 | 1 |
+| Villagia | 1,000 | 10 |
+| Portia | 1,200 | 50 |
