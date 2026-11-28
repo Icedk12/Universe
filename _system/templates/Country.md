@@ -7,30 +7,53 @@ Population:: ""
 ---
 # (Insert Country Name)
 
-## Description:
-An wealthy autocratic state that controls a large area of the Example Continent.
+### Description:
+An wealthy country that controls the entirety of the Example Continent.
 
 ## Capital City:
 
 | Name | Population | Wealth Factor |
 | :--- | :---: | ---: |
-| Capitolia | 100,000 | 100 |
+| X | 156,000 | 94 |
 
 ## Rulers:
 
+1. Haman Matterdam, Mayor (6/06/20)AS.
+2. Shaul Immenterdos, 1st King (22/03/23)AS.
+
+## Notable People:
+
 ## Timeline:
-(1/01/00): Country founded.
 
-(2/01/00): X became king.
+(-/-/-)BS: Hamlet of xyz was settled
 
-## Map
+(-/-/-)AS: X appointed as Role.
 
+(-/-/-)AS: X elected Mayor.
 
-## Locations
+## Map:
+
+![[Faras-Updated.png]]
+
+## Locations:
 
 | Name | Population | Wealth Factor |
 | :--- | :---: | ---: |
-| Capitolia | 100,000 | 100 |
-| Hamletia | 100 | 1 |
-| Villagia | 1,000 | 10 |
-| Portia | 1,200 | 50 |
+| X | 156,000 | 100 |
+| Y | 400 | 38 |
+| Z | 16,000 | 49 |
+| W | 1,200 | 45 |
+
+## Culture:
+
+### Symbols:
+
+### Religions:
+
+| Name | Percentage(%) |
+| :--- | :---: |
+| Nundeism | X% |
+| Old World | Y% |
+| Sovelism | Z% |
+| Other | W% |
+
